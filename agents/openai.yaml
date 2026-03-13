@@ -1,0 +1,13 @@
+interface:
+  display_name: Multi-Project Platform Architect
+  short_description: For humans: platform architecture playbook. For AI agents: policy-driven architecture guidance for multi-project systems.
+  category: Engineering
+  tags:
+    - architecture
+    - platform
+    - static-first
+    - nginx
+    - bff
+branding:
+  icon: layers
+  accent_color: '#2563EB'

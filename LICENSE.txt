@@ -1,0 +1,3 @@
+Proprietary / Internal Use Only
+
+This repository is provided for internal architecture governance, reusable AI skill packaging, and related platform engineering workflows unless replaced by a different license by the repository owner.
